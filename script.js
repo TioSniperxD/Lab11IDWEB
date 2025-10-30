@@ -256,7 +256,7 @@ function menuEstadisticas(){
                     if(i%2===0){
                         pares++;
                     }else{
-                        impareso++;
+                        impares++;
                     }
                 }
                 alert("En el rango de " + inicio + " a " + fin + " hay:\nPares: " + pares + "\nImpares: " + impares);
