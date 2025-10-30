@@ -227,7 +227,7 @@ function menuEstadisticas(){
                 let notas =[];
                 for(let i=0;i<N;i++){
                     let nota=parseFloat(prompt("Ingrese la nota " + (i+1) + ":"));
-                    if(isNaN(nota)){
+                    if(isNaN(nota)||nota<0||nota>20){
                         alert("Nota inválida. Intente nuevamente.");
                         i--;
                     }else{
